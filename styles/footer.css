@@ -1,0 +1,40 @@
+footer {
+  &.none {
+    display: none;
+  }
+
+  &.show {
+    display: block;
+  }
+  & .wrapper {
+    margin-top: 2.25rem;
+    display: flex;
+    align-items: center;
+
+    background-color: var(--danger);
+    height: 2.75rem;
+
+    border-radius: 0.75rem;
+
+    padding: 0.75rem;
+
+    & img:first-child {
+      margin-right: 0.5rem;
+
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+
+    & p {
+      margin-right: auto;
+
+      color: #fff;
+    }
+
+    & button {
+      border: 0;
+      background-color: transparent;
+      cursor: pointer;
+    }
+  }
+}

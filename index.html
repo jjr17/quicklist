@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desafio | Quicklist</title>
+
+    <link rel="stylesheet" href="styles/index.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <img class="desktop-only" src="assets/logo.svg" alt="Logo" />
+        </div>
+
+        <div>
+          <a href="#">
+            <img src="assets/arrow.svg" alt="Ícone de uma flecha" />
+          </a>
+        </div>
+
+        <h1>Compras da semana</h1>
+      </header>
+
+      <form>
+        <div>
+          <input type="text" placeholder="Adicione um novo item" id="product" />
+          <button id="product-add">Adicionar item</button>
+        </div>
+      </form>
+
+      <main>
+        <ul id="list" rol="list">
+          <li class="items">
+            <input type="checkbox" id="item-1" />
+            <label for="item-1" class="checkbox"></label>
+            <span>Pão de forma</span>
+            <button>
+              <img src="assets/trash.svg" alt="" />
+            </button>
+          </li>
+
+          <li class="items">
+            <input type="checkbox" id="item-2" />
+            <label for="item-2" class="checkbox"></label>
+            <span>Café preto</span>
+            <button>
+              <img src="assets/trash.svg" alt="" />
+            </button>
+          </li>
+
+          <li class="items">
+            <input type="checkbox" id="item-3" />
+            <label for="item-3" class="checkbox"></label>
+            <span>Suco de laranja</span>
+            <button>
+              <img src="assets/trash.svg" alt="" />
+            </button>
+          </li>
+
+          <li class="items">
+            <input type="checkbox" id="item-4" />
+            <label for="item-4" class="checkbox"></label>
+            <span>Bolacha</span>
+            <button>
+              <img src="assets/trash.svg" alt="" />
+            </button>
+          </li>
+        </ul>
+      </main>
+
+      <footer id="warning" class="none">
+        <div class="wrapper">
+          <img src="assets/warning.svg" alt="" />
+          <p>O item foi removido da lista</p>
+          <button>
+            <img src="assets/close.svg" alt="" />
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>

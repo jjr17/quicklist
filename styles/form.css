@@ -1,0 +1,63 @@
+form {
+  & div {
+    display: grid;
+
+    & input {
+      height: 2.75rem;
+      border: 2px solid var(--border);
+      border-radius: 0.5rem;
+
+      background-color: #fff;
+
+      padding: 1.125rem;
+
+      outline: none;
+      margin-bottom: 1rem;
+
+      font-size: var(--fs-base);
+      line-height: 1.4;
+
+      &:focus {
+        outline: 2px solid var(--brand);
+      }
+    }
+
+    & button {
+      border: 0;
+      height: 2.75rem;
+      border-radius: 0.5rem;
+
+      background-color: var(--brand);
+      color: #fff;
+
+      cursor: pointer;
+
+      &:hover {
+        background-color: var(--brand-hover);
+      }
+    }
+  }
+}
+
+@media (width >= 80em) {
+  form {
+    & div {
+      width: 100%;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+
+      & input {
+        width: 72%;
+
+        margin-bottom: 0;
+      }
+
+      & button {
+        width: 28%;
+      }
+    }
+  }
+}

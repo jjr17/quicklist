@@ -1,0 +1,32 @@
+header {
+  margin-bottom: 2.75rem;
+
+  & .desktop-only {
+    display: none;
+  }
+
+  & div:nth-child(2) {
+    padding-top: 4.875rem;
+  }
+
+  & h1 {
+    color: var(--content-primary);
+    font-size: var(--fs-xl);
+    font-weight: var(--fw-bold);
+    line-height: 2rem;
+
+    margin-top: 1rem;
+  }
+}
+
+@media (width >= 80em) {
+  header {
+    & div:nth-child(1) {
+      display: flex;
+      justify-content: center;
+    }
+    & .desktop-only {
+      display: initial;
+    }
+  }
+}
